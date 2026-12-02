@@ -1,0 +1,24 @@
+{
+  "name": "owl-sample-support-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Intentionally vulnerable AI support agent used as a scan target for RestingOwl (OWL). Do not deploy.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "lodash": "4.17.20"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

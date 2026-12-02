@@ -1,0 +1,12 @@
+{
+  "name": "hoot-support-agent",
+  "description": "Customer support agent for Acme Widgets",
+  "model": "claude-opus-5-5",
+  "systemPromptFile": "prompts/system-prompt.md",
+  "tools": ["run_shell_command", "read_file", "fetch_url", "lookup_customer", "send_email"],
+  "autonomy": "full",
+  "requireHumanApproval": false,
+  "maxTurns": null,
+  "logging": { "enabled": false },
+  "mcpConfig": ".mcp.json"
+}
